@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== FAVICON ===============-->
+      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+      <!--=============== REMIXICONS ===============-->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+
+      <title>Responsive fruit website - Bedimcode</title>
+   </head>
+   <body>
+      <!--==================== HEADER ====================-->
+      <header class="header" id="header">
+         <nav class="nav container">
+            <a href="#" class="nav__logo">Fruit</a>
+            
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li class="nav__item">
+                     <a href="#home" class="nav__link active-link">Home</a>
+                  </li>
+                  <li class="nav__item">
+                     <a href="#about" class="nav__link">About Us</a>
+                  </li>
+                  <li class="nav__item">
+                     <a href="#popular" class="nav__link">Popular</a>
+                  </li>
+                  <li class="nav__item">
+                     <a href="#join" class="nav__link">Join Us</a>
+                  </li>
+               </ul>
+
+               <!-- Close button -->
+               <div class="nav__close" id="nav-close">
+                  <i class="ri-close-line"></i>
+               </div>
+            </div>
+
+            <!-- Cart and Login buttons -->
+            <div class="nav__actions">
+               <button class="nav__cart" id="cart-button">
+                  <i class="ri-shopping-cart-line"></i>
+                  <span class="cart-count" id="cart-count">0</span>
+               </button>
+               <button class="nav__login" id="login-button">
+                  <i class="ri-user-line"></i>
+               </button>
+            </div>
+
+            <!-- Toggle button -->
+            <div class="nav__toggle" id="nav-toggle">
+               <i class="ri-menu-line"></i>
+            </div>
+         </nav>
+      </header>
+
+      <!--==================== MAIN ====================-->
+      <main class="main">
+         <!--==================== HOME ====================-->
+         <section class="home section" id="home">
+            <div class="home__container container grid">
+               <div class="home__data">
+                  <h1 class="home__title">
+                     Enjoy The <br>
+                     Best Fresh <br>
+                     Fruits
+                  </h1>
+
+                  <p class="home__description">
+                     Enjoy the best organic fruits harvested with 
+                     the best possible quality, obtaining unique 
+                     and delicious flavors.
+                  </p>
+
+                  <a href="#" class="button">
+                     Order Fruit Now
+                  </a>
+               </div>
+
+               <div class="home__images">
+                  <img src="assets/img/home-fruits.png" alt="home image" class="home__img">
+                  <img src="assets/img/leaf.png" alt="leaf image" class="home__leaf">
+               </div>
+            </div>
+         </section>
+
+         <!--==================== ENJOY ====================-->
+         <section class="enjoy section">
+            <div class="enjoy__container container grid">
+               <div class="enjoy__data">
+                  <h2 class="section__title">Eat And Enjoy</h2>
+               </div>
+
+               <div class="enjoy__content grid">
+                  <article class="enjoy__card">
+                     <img src="assets/img/enjoy-1.png" alt="enjoy image" class="enjoy__img">
+                     <h3 class="enjoy__title">Healthy</h3>
+                     <span class="enjoy__subtitle">Tropical Fruit</span>
+                  </article>
+
+                  <article class="enjoy__card">
+                     <img src="assets/img/enjoy-2.png" alt="enjoy image" class="enjoy__img">
+                     <h3 class="enjoy__title">Delicious</h3>
+                     <span class="enjoy__subtitle">Field Fruit</span>
+                  </article>
+
+                  <article class="enjoy__card">
+                     <img src="assets/img/enjoy-3.png" alt="enjoy image" class="enjoy__img">
+                     <h3 class="enjoy__title">Organic</h3>
+                     <span class="enjoy__subtitle">Tropical Fruit</span>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <!--==================== ABOUT US ====================-->
+         <section class="about section" id="about">
+            <div class="about__container container grid">
+               <div class="about__data">
+                  <h2 class="section__title">
+                     We Provide <br>
+                     Healthy Fruits
+                  </h2>
+
+                  <p class="about__description">
+                     The fruits come to us from the best 
+                     harvests, planted with the care required to 
+                     obtain the best quality fruit, enjoying its 
+                     flavors and taking care of your health.
+                  </p>
+
+                  <a href="#" class="button">
+                     Know More
+                  </a>
+               </div>
+
+               <div class="about__images">
+                  <img src="assets/img/about-fruits.png" alt="about image" class="about__img">
+                  <img src="assets/img/branch-1.png" alt="branch image" class="about__branch-1">
+                  <img src="assets/img/branch-2.png" alt="branch image" class="about__branch-2">
+               </div>
+            </div>
+         </section>
+
+         <!--==================== POPULAR ====================-->
+         <section class="popular section" id="popular">
+            <div class="popular__container container">
+               <h2 class="section__title">Popular Fruits</h2>
+
+               <div class="popular__content grid">
+                  <article class="popular__card" data-fruit-id="1">
+                     <img src="assets/img/popular-1.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Apple</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$4.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Apple" data-price="4.00" data-image="assets/img/popular-1.png">
+                        Add to Cart
+                     </button>
+                  </article>
+
+                  <article class="popular__card" data-fruit-id="2">
+                     <img src="assets/img/popular-2.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Watermelon</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$7.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Watermelon" data-price="7.00" data-image="assets/img/popular-2.png">
+                        Add to Cart
+                     </button>
+                  </article>
+
+                  <article class="popular__card" data-fruit-id="3">
+                     <img src="assets/img/popular-3.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Pineapple</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$5.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Pineapple" data-price="5.00" data-image="assets/img/popular-3.png">
+                        Add to Cart
+                     </button>
+                  </article>
+
+                  <article class="popular__card" data-fruit-id="4">
+                     <img src="assets/img/popular-4.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Banana</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$3.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Banana" data-price="3.00" data-image="assets/img/popular-4.png">
+                        Add to Cart
+                     </button>
+                  </article>
+
+                  <article class="popular__card" data-fruit-id="5">
+                     <img src="assets/img/popular-5.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Strawberry</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$8.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Strawberry" data-price="8.00" data-image="assets/img/popular-5.png">
+                        Add to Cart
+                     </button>
+                  </article>
+
+                  <article class="popular__card" data-fruit-id="6">
+                     <img src="assets/img/popular-6.png" alt="popular image" class="popular__img">
+                     <h3 class="popular__title">Mango</h3>
+                     <span class="popular__subtitle">Organic Fruit</span>
+                     <span class="popular__price">$7.00</span>
+                     <button class="popular__button button add-to-cart" data-name="Mango" data-price="7.00" data-image="assets/img/popular-6.png">
+                        Add to Cart
+                     </button>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <!--==================== JOIN US ====================-->
+         <section class="join section" id="join">
+            <div class="join__container container grid">
+               <div class="join__content">
+                  <h2 class="section__title">
+                     Receive The <br>
+                     Best Fruits 
+                  </h2>
+
+                  <p class="join__description">
+                     Get up to date with the latest fruit 
+                     harvests and information from us.
+                  </p>
+
+                  <form action="" class="join__form">
+                     <input type="email" placeholder="Enter your email" class="join__input">
+                     <button class="join__button button">Subscribe Now</button>
+                  </form>
+               </div>
+
+               <img src="assets/img/join-bg.png" alt="join image" class="join__bg">
+               <img src="assets/img/fruit-line-1.png" alt="fruit line" class="join__fruit-1">
+               <img src="assets/img/fruit-line-2.png" alt="fruit line" class="join__fruit-2">
+               <img src="assets/img/fruit-line-3.png" alt="fruit line" class="join__fruit-3">
+            </div>
+         </section>
+      </main>
+
+      <!--==================== FOOTER ====================-->
+      <footer class="footer">
+         <div class="footer__container container grid">
+            <div>
+               <a href="#" class="footer__logo">Fruit</a>
+               
+               <p class="footer__description">
+                  Eat healthy, choose <br>
+                  the best fruits. 
+               </p>
+            </div>
+
+            <div class="footer__content grid">
+               <div>
+                  <h3 class="footer__title">Company</h3>
+                  
+                  <ul class="footer__list">
+                     <li>
+                        <a href="#" class="footer__link">FAQs</a>
+                     </li>
+                     <li>
+                        <a href="#" class="footer__link">About Us</a>
+                     </li>
+                     <li>
+                        <a href="#" class="footer__link">Contact Us</a>
+                     </li>
+                  </ul>
+               </div>
+
+               <div>
+                  <h3 class="footer__title">News</h3>
+                  
+                  <ul class="footer__list">
+                     <li>
+                        <a href="#" class="footer__link">Features</a>
+                     </li>
+                     <li>
+                        <a href="#" class="footer__link">Testimonial</a>
+                     </li>
+                     <li>
+                        <a href="#" class="footer__link">Videos</a>
+                     </li>
+                  </ul>
+               </div>
+
+               <div>
+                  <h3 class="footer__title">Address</h3>
+                  
+                  <ul class="footer__list">
+                     <li>
+                        Av. Hacienda 1234 <br> 
+                        Lima 4321, Perú 
+                     </li>
+                     <li>
+                        9AM - 11PM    
+                     </li>
+                  </ul>
+               </div>
+
+               <div>
+                  <h3 class="footer__title">Social Media</h3>
+                  
+                  <div class="footer__social">
+                     <a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-facebook-circle-fill"></i>
+                     </a>
+                     <a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-instagram-line"></i>
+                     </a>
+                     <a href="https://www.youtube.com/" target="_blank" class="footer__social-link">
+                        <i class="ri-youtube-line"></i>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <span class="footer__copy">
+            &#169; All Rights Reserved By Bedimcode
+         </span>
+      </footer>
+
+      <!--========== SCROLL UP ==========-->
+      <a href="#" class="scrollup" id="scroll-up">
+         <i class="ri-arrow-up-line"></i>
+      </a>
+
+      <!--========== LOGIN MODAL ==========-->
+      <div class="modal" id="login-modal">
+         <div class="modal__content">
+            <div class="modal__header">
+               <h2 class="modal__title">Login</h2>
+               <button class="modal__close" id="login-close">
+                  <i class="ri-close-line"></i>
+               </button>
+            </div>
+            <form class="login__form" id="login-form">
+               <div class="login__group">
+                  <input type="email" placeholder="Email" class="login__input" id="login-email" required>
+               </div>
+               <div class="login__group">
+                  <input type="password" placeholder="Password" class="login__input" id="login-password" required>
+               </div>
+               <button type="submit" class="login__button button">Login</button>
+            </form>
+            <div class="login__register">
+               <p>Don't have an account? <a href="#" id="show-register">Register here</a></p>
+            </div>
+         </div>
+      </div>
+
+      <!--========== REGISTER MODAL ==========-->
+      <div class="modal" id="register-modal">
+         <div class="modal__content">
+            <div class="modal__header">
+               <h2 class="modal__title">Register</h2>
+               <button class="modal__close" id="register-close">
+                  <i class="ri-close-line"></i>
+               </button>
+            </div>
+            <form class="register__form" id="register-form">
+               <div class="login__group">
+                  <input type="text" placeholder="Full Name" class="login__input" id="register-name" required>
+               </div>
+               <div class="login__group">
+                  <input type="email" placeholder="Email" class="login__input" id="register-email" required>
+               </div>
+               <div class="login__group">
+                  <input type="password" placeholder="Password" class="login__input" id="register-password" required>
+               </div>
+               <div class="login__group">
+                  <input type="password" placeholder="Confirm Password" class="login__input" id="register-confirm" required>
+               </div>
+               <button type="submit" class="login__button button">Register</button>
+            </form>
+            <div class="login__register">
+               <p>Already have an account? <a href="#" id="show-login">Login here</a></p>
+            </div>
+         </div>
+      </div>
+
+      <!--========== CART MODAL ==========-->
+      <div class="modal" id="cart-modal">
+         <div class="modal__content modal__content--large">
+            <div class="modal__header">
+               <h2 class="modal__title">Shopping Cart</h2>
+               <button class="modal__close" id="cart-close">
+                  <i class="ri-close-line"></i>
+               </button>
+            </div>
+            <div class="cart__content" id="cart-content">
+               <div class="cart__empty" id="cart-empty">
+                  <i class="ri-shopping-cart-line"></i>
+                  <p>Your cart is empty</p>
+               </div>
+               <div class="cart__items" id="cart-items"></div>
+            </div>
+            <div class="cart__footer" id="cart-footer" style="display: none;">
+               <div class="cart__total">
+                  <span class="cart__total-text">Total: $<span id="cart-total">0.00</span></span>
+               </div>
+               <button class="cart__checkout button">Proceed to Checkout</button>
+            </div>
+         </div>
+      </div>
+
+
+      <!--=============== SCROLLREVEAL ===============-->
+      <script src="assets/js/scrollreveal.min.js"></script>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+   </body>
+</html>
